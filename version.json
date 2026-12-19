@@ -1,7 +1,7 @@
 {
-  "versionCode": 42,
-  "versionName": "1.3.17",
-  "apkUrl": "https://github.com/MuuXii/mealbill-releases/releases/download/v1.3.17/MealBill-1.3.17.apk",
-  "sha256": "40aa6a42ae49edf426f6dee06ecf76a736b97f6e66b4e977b0add2e78b41fff2",
-  "changelog": "feat: 支持后台下载与通知栏进度，优化京东外卖识别、送达反馈和订单提醒"
+  "versionCode": 45,
+  "versionName": "1.3.18",
+  "apkUrl": "https://github.com/MuuXii/mealbill-releases/releases/download/v1.3.18/MealBill-1.3.18.apk",
+  "sha256": "573d36ec6cdd8424f90e892f1099437c33a684b8463030179d5b69393fcc1c37",
+  "changelog": "feat: 新增京东识别诊断，支持保存和分享脱敏日志，自动清理过期记录"
 }
