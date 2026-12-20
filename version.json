@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "1.3.19",
-  "apkUrl": "https://github.com/MuuXii/mealbill-releases/releases/download/v1.3.19/MealBill-1.3.19.apk",
-  "sha256": "927e1b3245a823e6e0da0eb62f8451fa5ad8ff6af76cfbc46be2f8b2147ad8e3",
-  "changelog": "feat: 小工具新增功德榜，支持送花和收花提醒，优化历史加载、弹窗动效和京东识别反馈\n\n- 小工具新增功德榜。每条有效帮拿记录可送一次花，批量清算算一次。只按收到的花排名，送花不扣分。\n- 收花提醒可单独关闭，点击直达功德榜。获得送花机会时保持静默。\n- 历史页分批加载，筛选覆盖整个账本。统一页面转场和弹窗动效，京东识别诊断居中打开。\n- 京东识别结束立即显示一次系统短提示，不再发送本人的结果通知。"
+  "versionCode": 56,
+  "versionName": "1.3.20",
+  "apkUrl": "https://github.com/MuuXii/mealbill-releases/releases/download/v1.3.20/MealBill-1.3.20.apk",
+  "sha256": "fbfeb5fc60668abb0cf94a5eb9cc4fbfff283395ef9e5fd7e13d6b15f5522f3b",
+  "changelog": "fix: 优化请求编辑与页面切换动效，修复识别诊断卡片的圆形阴影\n\n- 在「帮我拿」中打开请求或手动发布时增加过渡动画，返回时保留列表位置。\n- 京东识别诊断改用整张卡片高亮，修复点击时的圆形阴影，展开和收起详情更自然。\n- 补齐登录、注册和选择账本时的过渡动画。"
 }
